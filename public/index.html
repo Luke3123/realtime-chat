@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chat</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <form id="login" hidden>
+    <h1 data-text="welcome"></h1>
+    <label><span data-text="username"></span><input name="username" autocomplete="username" required></label>
+    <label><span data-text="password"></span><input name="password" type="password" autocomplete="current-password" required></label>
+    <p class="error" role="alert"></p>
+    <button class="main" value="login" data-text="login"></button>
+    <button value="register" data-text="register"></button>
+    <button type="button" class="language"></button>
+    <small data-text="author"></small>
+  </form>
+
+  <div id="chat" hidden>
+    <aside>
+      <div class="top">
+        <button id="profile"></button>
+        <button id="new" class="main" data-text="new"></button>
+      </div>
+      <p id="offline" role="status" data-text="reconnecting" hidden></p>
+      <div id="conversations"></div>
+      <div class="bottom">
+        <button class="language"></button>
+        <button id="logout" data-text="logout"></button>
+        <small data-text="author"></small>
+      </div>
+    </aside>
+
+    <main>
+      <p id="nothing" data-text="nothing"></p>
+      <section id="open" hidden>
+        <header>
+          <button id="back" data-label="back">←</button>
+          <div>
+            <h1 id="title"></h1>
+            <p id="about"></p>
+          </div>
+        </header>
+        <div id="messages">
+          <button id="older" data-text="older"></button>
+          <div id="list" aria-live="polite"></div>
+        </div>
+        <form id="write">
+          <input name="text" maxlength="2000" autocomplete="off" data-hint="write">
+          <button class="main" data-text="send"></button>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <div id="message" role="alert" hidden></div>
+
+  <dialog id="new-dialog">
+    <form method="dialog">
+      <label><span data-text="people"></span><input name="usernames" required autocomplete="off"></label>
+      <div class="buttons">
+        <button value="" formnovalidate data-text="cancel"></button>
+        <button value="ok" class="main" data-text="start"></button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="profile-dialog">
+    <form method="dialog">
+      <label><span data-text="name"></span><input name="name" maxlength="40" autocomplete="off"></label>
+      <label><span data-text="bio"></span><textarea name="bio" maxlength="200" rows="3"></textarea></label>
+      <div class="buttons">
+        <button value="" formnovalidate data-text="cancel"></button>
+        <button value="ok" class="main" data-text="save"></button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
