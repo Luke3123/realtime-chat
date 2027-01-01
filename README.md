@@ -11,7 +11,7 @@ Chat with accounts, profiles, private conversations and groups. The messages arr
 You need [Node.js](https://nodejs.org) 24 or newer.
 
 ```
-git clone https://github.com/Luke3123/realtime-chat.git
+git clone https://github.com/lukasscruzz/realtime-chat.git
 cd realtime-chat
 npm install
 npm start

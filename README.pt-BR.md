@@ -11,7 +11,7 @@ Chat com contas, perfis, conversas privadas e grupos. As mensagens chegam na hor
 Precisa do [Node.js](https://nodejs.org) 24 ou mais novo.
 
 ```
-git clone https://github.com/Luke3123/realtime-chat.git
+git clone https://github.com/lukasscruzz/realtime-chat.git
 cd realtime-chat
 npm install
 npm start
